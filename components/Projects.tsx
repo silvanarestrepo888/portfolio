@@ -63,199 +63,374 @@ export default function Projects() {
           </motion.p>
         </motion.div>
 
-        {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {/* Project 1 - Johnson & Johnson */}
+        {/* Sophisticated Projects Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Project 1 - Johnson & Johnson - CHiME Care */}
           <motion.div
-            className="group relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
-            initial={{ opacity: 0, y: 30 }}
+            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            whileHover={{ y: -8 }}
+            transition={{ duration: 1.0, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+            whileHover={{ y: -12, scale: 1.02 }}
           >
-            <div className="relative aspect-[4/3] overflow-hidden">
+            <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
-                alt="Johnson & Johnson Project"
+                alt="Johnson & Johnson CHiME Care - Ophthalmic Practice Innovation"
                 fill
-                className="object-cover transition-transform duration-700 group-hover:scale-110"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="absolute top-4 right-4 w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-medium">
+              <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
+              
+              {/* Project Number Badge */}
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 01
               </div>
+              
+              {/* Hover Overlay Content */}
+              <div className="absolute inset-0 flex items-end p-8 opacity-0 group-hover:opacity-100 transition-all duration-700">
+                <div className="text-white">
+                  <p className="text-sm font-medium text-white/90 mb-2">2022 • Johnson & Johnson Surgical Vision</p>
+                  <p className="text-lg font-semibold">Elevating Ophthalmic Practices</p>
+                </div>
+              </div>
             </div>
-            <div className="p-6">
-              <h3 className="text-xl font-semibold text-slate-900 mb-2">Johnson & Johnson</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Strategic consulting for digital transformation and customer experience optimization.
+            
+            <div className="p-8">
+              <div className="mb-4">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                  CHiME Care J&J
+                </h3>
+                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                  Ophthalmic Practice Innovation
+                </p>
+              </div>
+              
+              <p className="text-neutral-600 leading-relaxed mb-6 text-lg">
+                For optometrists and surgeons, precision is essential—every decision affects patient vision outcomes. CHiME Care was envisioned as an intelligent support system that guides practitioners through complex surgical workflows.
               </p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['Design Ops', 'Product Direction', 'Service Design'].map((tag) => (
+                  <span key={tag} className="px-3 py-1 bg-neutral-100 text-neutral-700 text-sm font-medium rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              
               <Link 
-                href="/projects/johnson-johnson"
-                className="inline-flex items-center text-orange-500 font-medium hover:text-orange-600 transition-colors duration-300"
+                href="/projects/chime-care"
+                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
-                View Project
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
+                <motion.svg 
+                  className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                  initial={{ x: 0 }}
+                  whileHover={{ x: 4 }}
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+                </motion.svg>
               </Link>
             </div>
           </motion.div>
 
           {/* Project 2 - Nomade Hotels */}
           <motion.div
-            className="group relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
-            initial={{ opacity: 0, y: 30 }}
+            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            whileHover={{ y: -8 }}
+            transition={{ duration: 1.0, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
+            whileHover={{ y: -12, scale: 1.02 }}
           >
-            <div className="relative aspect-[4/3] overflow-hidden">
+            <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
-                alt="Nomade Hotels Project"
+                alt="Nomade Hotels - Luxury Hospitality Experience Design"
                 fill
-                className="object-cover transition-transform duration-700 group-hover:scale-110"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="absolute top-4 right-4 w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-medium">
+              <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
+              
+              {/* Project Number Badge */}
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 02
               </div>
+              
+              {/* Hover Overlay Content */}
+              <div className="absolute inset-0 flex items-end p-8 opacity-0 group-hover:opacity-100 transition-all duration-700">
+                <div className="text-white">
+                  <p className="text-sm font-medium text-white/90 mb-2">2021 • Nomade Hotels Group</p>
+                  <p className="text-lg font-semibold">Luxury Hospitality Redefined</p>
+                </div>
+              </div>
             </div>
-            <div className="p-6">
-              <h3 className="text-xl font-semibold text-slate-900 mb-2">Nomade Hotels</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Luxury hospitality experience design and operational excellence strategy.
+            
+            <div className="p-8">
+              <div className="mb-4">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                  Nomade Hotels
+                </h3>
+                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                  Luxury Hospitality Experience Design
+                </p>
+              </div>
+              
+              <p className="text-neutral-600 leading-relaxed mb-6 text-lg">
+                In the luxury hospitality space, every touchpoint must reflect the brand's essence. Nomade Hotels needed a comprehensive experience strategy that would differentiate them in a competitive market while maintaining operational excellence.
               </p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['Experience Strategy', 'Brand Architecture', 'Service Design'].map((tag) => (
+                  <span key={tag} className="px-3 py-1 bg-neutral-100 text-neutral-700 text-sm font-medium rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              
               <Link 
                 href="/projects/nomade-hotels"
-                className="inline-flex items-center text-orange-500 font-medium hover:text-orange-600 transition-colors duration-300"
+                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
-                View Project
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
+                <motion.svg 
+                  className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                  initial={{ x: 0 }}
+                  whileHover={{ x: 4 }}
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+                </motion.svg>
               </Link>
             </div>
           </motion.div>
 
           {/* Project 3 - Parques Reunidos */}
           <motion.div
-            className="group relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
-            initial={{ opacity: 0, y: 30 }}
+            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            whileHover={{ y: -8 }}
+            transition={{ duration: 1.0, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            whileHover={{ y: -12, scale: 1.02 }}
           >
-            <div className="relative aspect-[4/3] overflow-hidden">
+            <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
-                alt="Parques Reunidos Project"
+                alt="Parques Reunidos - Entertainment Industry Transformation"
                 fill
-                className="object-cover transition-transform duration-700 group-hover:scale-110"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="absolute top-4 right-4 w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-medium">
+              <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
+              
+              {/* Project Number Badge */}
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 03
               </div>
+              
+              {/* Hover Overlay Content */}
+              <div className="absolute inset-0 flex items-end p-8 opacity-0 group-hover:opacity-100 transition-all duration-700">
+                <div className="text-white">
+                  <p className="text-sm font-medium text-white/90 mb-2">2020 • Parques Reunidos Group</p>
+                  <p className="text-lg font-semibold">Entertainment Industry Innovation</p>
+                </div>
+              </div>
             </div>
-            <div className="p-6">
-              <h3 className="text-xl font-semibold text-slate-900 mb-2">Parques Reunidos</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Entertainment industry digital transformation and customer journey optimization.
+            
+            <div className="p-8">
+              <div className="mb-4">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                  Parques Reunidos
+                </h3>
+                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                  Entertainment Industry Transformation
+                </p>
+              </div>
+              
+              <p className="text-neutral-600 leading-relaxed mb-6 text-lg">
+                The entertainment industry faced unprecedented challenges during the pandemic. Parques Reunidos needed a comprehensive digital transformation strategy to reimagine guest experiences and operational efficiency across their global theme park portfolio.
               </p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['Digital Transformation', 'Customer Experience', 'Operational Excellence'].map((tag) => (
+                  <span key={tag} className="px-3 py-1 bg-neutral-100 text-neutral-700 text-sm font-medium rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              
               <Link 
                 href="/projects/parques-reunidos"
-                className="inline-flex items-center text-orange-500 font-medium hover:text-orange-600 transition-colors duration-300"
+                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
-                View Project
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
+                <motion.svg 
+                  className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                  initial={{ x: 0 }}
+                  whileHover={{ x: 4 }}
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+                </motion.svg>
               </Link>
             </div>
           </motion.div>
 
           {/* Project 4 - Globant */}
           <motion.div
-            className="group relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
-            initial={{ opacity: 0, y: 30 }}
+            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.8 }}
-            whileHover={{ y: -8 }}
+            transition={{ duration: 1.0, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            whileHover={{ y: -12, scale: 1.02 }}
           >
-            <div className="relative aspect-[4/3] overflow-hidden">
+            <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
-                alt="Globant Project"
+                alt="Globant - AI-Driven Platform Development"
                 fill
-                className="object-cover transition-transform duration-700 group-hover:scale-110"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="absolute top-4 right-4 w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-medium">
+              <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
+              
+              {/* Project Number Badge */}
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 04
               </div>
+              
+              {/* Hover Overlay Content */}
+              <div className="absolute inset-0 flex items-end p-8 opacity-0 group-hover:opacity-100 transition-all duration-700">
+                <div className="text-white">
+                  <p className="text-sm font-medium text-white/90 mb-2">2019-2021 • Globant</p>
+                  <p className="text-lg font-semibold">Empowering 31,000+ Developers</p>
+                </div>
+              </div>
             </div>
-            <div className="p-6">
-              <h3 className="text-xl font-semibold text-slate-900 mb-2">Globant</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Technology consulting and digital product strategy for global scale.
+            
+            <div className="p-8">
+              <div className="mb-4">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                  Globant
+                </h3>
+                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                  AI-Driven Platform Development
+                </p>
+              </div>
+              
+              <p className="text-neutral-600 leading-relaxed mb-6 text-lg">
+                At Globant, I led the development of AI-driven platforms that empowered over 31,000 developers worldwide. The challenge was creating intuitive experiences that would scale across diverse teams while maintaining the human touch in technology adoption.
               </p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['AI/ML Platforms', 'Developer Experience', 'Scale Design'].map((tag) => (
+                  <span key={tag} className="px-3 py-1 bg-neutral-100 text-neutral-700 text-sm font-medium rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              
               <Link 
                 href="/projects/globant"
-                className="inline-flex items-center text-orange-500 font-medium hover:text-orange-600 transition-colors duration-300"
+                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
-                View Project
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
+                <motion.svg 
+                  className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                  initial={{ x: 0 }}
+                  whileHover={{ x: 4 }}
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+                </motion.svg>
               </Link>
             </div>
           </motion.div>
 
-          {/* Project 5 - Additional Project */}
+          {/* Project 5 - Kayanee */}
           <motion.div
-            className="group relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
-            initial={{ opacity: 0, y: 30 }}
+            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 1.0 }}
-            whileHover={{ y: -8 }}
+            transition={{ duration: 1.0, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
+            whileHover={{ y: -12, scale: 1.02 }}
           >
-            <div className="relative aspect-[4/3] overflow-hidden">
+            <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
-                alt="Additional Project"
+                alt="Kayanee - Wellness Platform for Women in Saudi Arabia"
                 fill
-                className="object-cover transition-transform duration-700 group-hover:scale-110"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="absolute top-4 right-4 w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-sm font-medium">
+              <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
+              
+              {/* Project Number Badge */}
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 05
               </div>
+              
+              {/* Hover Overlay Content */}
+              <div className="absolute inset-0 flex items-end p-8 opacity-0 group-hover:opacity-100 transition-all duration-700">
+                <div className="text-white">
+                  <p className="text-sm font-medium text-white/90 mb-2">2023 • Kayanee</p>
+                  <p className="text-lg font-semibold">Empowering Women in Saudi Arabia</p>
+                </div>
+              </div>
             </div>
-            <div className="p-6">
-              <h3 className="text-xl font-semibold text-slate-900 mb-2">Strategic Consulting</h3>
-              <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Cross-industry experience design and operational transformation projects.
+            
+            <div className="p-8">
+              <div className="mb-4">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                  Kayanee
+                </h3>
+                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                  Wellness Platform for Women in Saudi Arabia
+                </p>
+              </div>
+              
+              <p className="text-neutral-600 leading-relaxed mb-6 text-lg">
+                Kayanee represents a groundbreaking wellness platform designed specifically for women in Saudi Arabia. The challenge was creating a culturally sensitive, empowering experience that would resonate with local women while providing access to essential wellness resources.
               </p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['Cultural Design', 'Women\'s Wellness', 'Saudi Market'].map((tag) => (
+                  <span key={tag} className="px-3 py-1 bg-neutral-100 text-neutral-700 text-sm font-medium rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              
               <Link 
-                href="/projects/strategic-consulting"
-                className="inline-flex items-center text-orange-500 font-medium hover:text-orange-600 transition-colors duration-300"
+                href="/projects/kayanee"
+                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
-                View Project
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
+                <motion.svg 
+                  className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                  initial={{ x: 0 }}
+                  whileHover={{ x: 4 }}
+                >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+                </motion.svg>
               </Link>
             </div>
           </motion.div>
