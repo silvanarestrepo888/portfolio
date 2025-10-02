@@ -1,6 +1,4 @@
-'use client'
-
-import { useParams } from 'next/navigation'
+import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
@@ -156,9 +154,20 @@ const projects: Record<string, ProjectData> = {
   }
 }
 
-export default function ProjectDetail() {
-  const params = useParams()
-  const project = projects[params.slug as string]
+export async function generateStaticParams() {
+  return Object.keys(projects).map((slug) => ({
+    slug: slug,
+  }))
+}
+
+interface Props {
+  params: {
+    slug: string
+  }
+}
+
+export default function ProjectDetail({ params }: Props) {
+  const project = projects[params.slug]
 
   if (!project) {
     return (
