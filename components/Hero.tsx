@@ -83,50 +83,75 @@ export default function Hero() {
                 <div className="w-8 h-px bg-gradient-to-l from-orange-500 to-transparent" />
               </motion.div>
 
-              {/* Main Headline */}
+              {/* Main Headline - Landor Sophistication */}
               <motion.h1 
-                className="text-6xl md:text-7xl lg:text-8xl font-light leading-[0.9] tracking-tight text-slate-900"
+                className="text-7xl md:text-8xl lg:text-9xl font-light leading-[0.85] tracking-[-0.02em] text-neutral-900"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.4 }}
+                transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
               >
-                Experience
-                <br />
-                <span className="text-orange-500 font-normal">Architect</span>
+                <span className="block font-extralight">Experience</span>
+                <span className="block font-light text-primary mt-2">Architect</span>
               </motion.h1>
 
-              {/* Subtitle */}
-              <motion.p 
-                className="text-xl md:text-2xl font-light leading-relaxed text-slate-600 max-w-lg"
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.6 }}
-              >
-                Transforming business vision into human experiences—where strategic design meets operational excellence.
-              </motion.p>
-
-              {/* CTA Buttons */}
+              {/* Sophisticated Subtitle */}
               <motion.div 
-                className="flex flex-col sm:flex-row gap-4 pt-4"
+                className="mt-8 max-w-2xl"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.8 }}
+                transition={{ duration: 1.0, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
+              >
+                <p className="text-2xl md:text-3xl font-light leading-[1.4] text-neutral-700 mb-6">
+                  Transforming business vision into human experiences—where strategic design meets operational excellence and technological possibility.
+                </p>
+                <div className="flex items-center gap-4 text-sm font-medium text-neutral-500 uppercase tracking-[0.15em]">
+                  <span>Strategic Design</span>
+                  <div className="w-8 h-px bg-gradient-to-r from-primary to-transparent"></div>
+                  <span>Experience Architecture</span>
+                  <div className="w-8 h-px bg-gradient-to-r from-primary to-transparent"></div>
+                  <span>Digital Transformation</span>
+                </div>
+              </motion.div>
+
+              {/* Sophisticated CTA Buttons */}
+              <motion.div 
+                className="flex flex-col sm:flex-row gap-6 pt-8"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1.0, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
               >
                 <motion.a
                   href="#projects"
-                  className="inline-flex items-center justify-center px-8 py-4 bg-orange-500 text-white font-medium rounded-lg transition-all duration-300 hover:bg-orange-600 hover:shadow-lg hover:-translate-y-1"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
+                  className="group relative inline-flex items-center justify-center px-10 py-4 bg-primary text-white font-medium rounded-2xl transition-all duration-500 hover:bg-primary-dark hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
                 >
-                  View My Work
+                  <span className="relative z-10">View My Work</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-light to-primary-dark opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <motion.div 
+                    className="absolute inset-0 bg-white/20 scale-0 group-hover:scale-100 transition-transform duration-500"
+                    initial={{ scale: 0 }}
+                    whileHover={{ scale: 1 }}
+                  />
                 </motion.a>
+                
                 <motion.a
                   href="#about"
-                  className="inline-flex items-center justify-center px-8 py-4 text-slate-700 font-medium border border-slate-300 rounded-lg transition-all duration-300 hover:border-orange-500 hover:text-orange-500 hover:shadow-md hover:-translate-y-1"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
+                  className="group inline-flex items-center justify-center px-10 py-4 text-neutral-700 font-medium border-2 border-neutral-300 rounded-2xl transition-all duration-500 hover:border-primary hover:text-primary hover:shadow-xl hover:-translate-y-2"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
                 >
-                  About Me
+                  <span className="group-hover:translate-x-1 transition-transform duration-300">About Me</span>
+                  <motion.svg 
+                    className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" 
+                    fill="none" 
+                    stroke="currentColor" 
+                    viewBox="0 0 24 24"
+                    initial={{ x: 0 }}
+                    whileHover={{ x: 4 }}
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </motion.svg>
                 </motion.a>
               </motion.div>
             </motion.div>

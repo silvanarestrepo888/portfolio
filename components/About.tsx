@@ -64,44 +64,61 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            {/* Main Description */}
-            <motion.p 
-              className="text-lg md:text-xl font-light leading-relaxed text-slate-600"
+            {/* Authentic Personal Story */}
+            <motion.div 
+              className="space-y-8"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              I believe the most compelling stories begin with <em className="font-serif italic text-orange-500">curiosity</em>—the kind that questions the status quo and imagines what could be. As an Experience Architect, I transform business vision into human experiences that resonate, inspire, and drive meaningful change.
-            </motion.p>
+              <p className="text-xl md:text-2xl font-light leading-[1.6] text-neutral-700">
+                I believe the most compelling stories begin with <em className="font-serif italic text-primary">curiosity</em>—a spark that has carried me across continents, blending perspectives from anthropology to business, innovation to experience design.
+              </p>
+              
+              <p className="text-lg md:text-xl font-light leading-[1.6] text-neutral-600">
+                At my core, I am an <strong className="font-medium text-neutral-900">architect of invisible systems</strong>, designing experiences that touch the human soul. From wellness platforms to AI-driven systems empowering 31,000+ developers worldwide—my mission remains: <em className="font-serif italic text-primary">connecting strategic goals with human perspective</em>.
+              </p>
+            </motion.div>
 
-            {/* Key Points */}
+            {/* Authentic Achievements & Approach */}
             <motion.div 
-              className="space-y-6"
+              className="space-y-8"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.6 }}
             >
-              <div className="flex items-start gap-4">
-                <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
-                <p className="text-slate-600 leading-relaxed">
-                  <strong className="text-slate-900">Strategic Vision:</strong> I help organizations define their purpose and translate it into actionable strategies that align teams and drive results.
-                </p>
-              </div>
-              
-              <div className="flex items-start gap-4">
-                <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
-                <p className="text-slate-600 leading-relaxed">
-                  <strong className="text-slate-900">Human-Centered Design:</strong> Every solution starts with understanding the people who will use it, ensuring experiences that feel intuitive and meaningful.
-                </p>
-              </div>
-              
-              <div className="flex items-start gap-4">
-                <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
-                <p className="text-slate-600 leading-relaxed">
-                  <strong className="text-slate-900">Operational Excellence:</strong> I bridge the gap between strategy and execution, creating systems that deliver consistent, high-quality experiences.
-                </p>
+              <div className="space-y-6">
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="text-lg font-semibold text-neutral-900 mb-2">Strategic Vision & Execution</h4>
+                    <p className="text-neutral-600 leading-relaxed">
+                      I help organizations define their purpose and translate it into actionable strategies. From Johnson & Johnson's digital transformation to Nomade Hotels' luxury experience design—I create systems that align teams and drive measurable results.
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="text-lg font-semibold text-neutral-900 mb-2">Human-Centered Innovation</h4>
+                    <p className="text-neutral-600 leading-relaxed">
+                      Every solution starts with understanding the people who will use it. From AI-driven platforms serving 31,000+ developers to wellness experiences empowering women in Saudi Arabia—I ensure experiences that feel intuitive, meaningful, and transformative.
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="text-lg font-semibold text-neutral-900 mb-2">Operational Excellence</h4>
+                    <p className="text-neutral-600 leading-relaxed">
+                      I bridge the gap between strategy and execution, creating systems that deliver consistent, high-quality experiences. From entertainment industry transformations to healthcare innovation—I build frameworks that scale and evolve.
+                    </p>
+                  </div>
+                </div>
               </div>
             </motion.div>
 
