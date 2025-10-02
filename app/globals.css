@@ -519,3 +519,16 @@ strong, .bold {
 .text-balance {
   text-wrap: balance;
 }
+
+/* CRITICAL: Force visibility fallbacks for Framer Motion */
+.opacity-100 {
+  opacity: 1 !important;
+}
+
+.translate-x-0 {
+  transform: translateX(0) !important;
+}
+
+.translate-y-0 {
+  transform: translateY(0) !important;
+}
