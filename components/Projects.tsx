@@ -1,14 +1,14 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import BackgroundSystem from './BackgroundSystem'
-import { DESIGN_SYSTEM } from '@/lib/design-system'
-import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from '@/lib/design-constants'
+import { DESIGN_SYSTEM } from '../lib/design-system'
+import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from '../lib/design-constants'
 
 export default function Projects() {
   return (
     <section id="projects" className="relative">
-      <BackgroundSystem variant="accent" overlay="gradient" className="py-20 md:py-24 lg:py-32">
-        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
+      <BackgroundSystem variant="accent" overlay="gradient" className={SPACING.section.padding}>
+        <div className={`${SPACING.container.maxWidth} ${SPACING.container.margin} ${SPACING.container.padding}`}>
         {/* Section Header */}
           <div className="mb-16 md:mb-20 text-center">
             <div className="inline-flex items-center gap-6 text-sm font-light tracking-widest uppercase text-muted-foreground/80 mb-8">
@@ -16,10 +16,10 @@ export default function Projects() {
               <span className="px-4 py-1 border border-orange-500/20 rounded-full bg-orange-500/5">02</span>
               <div className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"></div>
             </div>
-            <h2 className="font-serif font-extralight text-center tracking-[-0.015em] mb-6 text-foreground text-7xl">
+            <h2 className={`font-serif ${FONT_WEIGHTS.extralight} text-center ${LETTER_SPACING.custom.heading} mb-6 text-foreground ${FONT_SIZES['7xl']}`}>
             Projects
           </h2>
-            <p className="text-xl font-light leading-relaxed max-w-3xl mx-auto text-muted-foreground/90">
+            <p className={`${FONT_SIZES.xl} ${FONT_WEIGHTS.light} ${LINE_HEIGHTS.relaxed} max-w-3xl mx-auto text-muted-foreground/90`}>
               A selection of strategic consulting projects across various industries.
           </p>
         </div>

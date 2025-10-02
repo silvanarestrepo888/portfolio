@@ -5,14 +5,14 @@ import { motion } from 'framer-motion'
 import BackgroundSystem from './BackgroundSystem'
 import AnimatedSection from './animations/AnimatedSection'
 import StaggeredContainer from './animations/StaggeredContainer'
-import { DESIGN_SYSTEM } from '@/lib/design-system'
-import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from '@/lib/design-constants'
+import { DESIGN_SYSTEM } from '../lib/design-system'
+import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from '../lib/design-constants'
 
 export default function About() {
   return (
     <section id="about" className="relative">
-      <BackgroundSystem variant="primary" overlay="light" className="py-20 md:py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl relative px-6 sm:px-8 lg:px-12 xl:px-16">
+      <BackgroundSystem variant="primary" overlay="light" className={SPACING.section.padding}>
+        <div className={`${SPACING.container.margin} ${SPACING.container.maxWidth} relative ${SPACING.container.padding}`}>
         {/* Section Header */}
         <AnimatedSection delay={0.2} className="mb-16 md:mb-20 text-center">
           <motion.div 
@@ -47,7 +47,7 @@ export default function About() {
             />
           </motion.div>
           <motion.h2
-            className="font-serif font-extralight text-center tracking-[-0.015em] mb-6 text-foreground text-7xl"
+            className={`font-serif ${FONT_WEIGHTS.extralight} text-center ${LETTER_SPACING.custom.heading} mb-6 text-foreground ${FONT_SIZES['7xl']}`}
             initial={{ y: 50, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             viewport={{ once: true }}

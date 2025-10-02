@@ -3,8 +3,8 @@
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import BackgroundSystem from './BackgroundSystem'
-import { DESIGN_SYSTEM } from '@/lib/design-system'
-import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING, ANIMATIONS } from '@/lib/design-constants'
+import { DESIGN_SYSTEM } from '../lib/design-system'
+import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING, ANIMATIONS } from '../lib/design-constants'
 
 export default function Hero() {
   const letterVariants = {
@@ -43,7 +43,7 @@ export default function Hero() {
 
   return (
     <section id="hero" className="relative">
-      <BackgroundSystem variant="hero" overlay="none" className="min-h-screen flex items-center justify-center px-6 sm:px-8 lg:px-12 xl:px-16">
+      <BackgroundSystem variant="hero" overlay="none" className={`min-h-screen flex items-center justify-center ${SPACING.container.padding}`}>
         {/* Portrait Overlay */}
         <motion.div 
           className="absolute inset-0 opacity-5 z-5"
@@ -62,7 +62,7 @@ export default function Hero() {
         </motion.div>
 
         {/* Main Content */}
-        <div className="relative z-10 max-w-7xl mx-auto text-center">
+        <div className={`relative z-10 ${SPACING.container.maxWidth} ${SPACING.container.margin} text-center`}>
           <div className="relative mb-8">
             {/* Geometric Pattern Background */}
             <motion.div 
@@ -91,7 +91,7 @@ export default function Hero() {
             {/* Main Title - EXPERIENCE */}
             <div className="overflow-hidden">
             <motion.h1
-              className="text-9xl font-bold leading-none tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-orange-600 to-orange-400 relative mb-4"
+              className={`${FONT_SIZES['9xl']} ${FONT_WEIGHTS.bold} ${LINE_HEIGHTS.none} ${LETTER_SPACING.tight} text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-orange-600 to-orange-400 relative mb-4`}
                 initial={{ y: 200, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ 
@@ -124,7 +124,7 @@ export default function Hero() {
             {/* Subtitle - ARCHITECT */}
             <div className="overflow-hidden">
             <motion.h1
-              className="text-7xl font-light leading-none tracking-wide text-foreground/80"
+              className={`${FONT_SIZES['7xl']} ${FONT_WEIGHTS.light} ${LINE_HEIGHTS.none} ${LETTER_SPACING.wide} text-foreground/80`}
                 initial={{ x: 200, opacity: 0 }}
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ 
@@ -181,7 +181,7 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <motion.div
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6 mb-16"
+          className={`flex flex-col sm:flex-row items-center justify-center ${SPACING.element.large} mb-16`}
             variants={containerVariants}
             initial="hidden"
             animate="visible"

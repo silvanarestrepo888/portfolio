@@ -1,11 +1,12 @@
 import BackgroundSystem from './BackgroundSystem'
 import { Mail, Linkedin, Github, ArrowUpRight } from 'lucide-react'
+import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from '../lib/design-constants'
 
 export default function Footer() {
   return (
     <section id="footer" className="relative">
       <BackgroundSystem variant="primary" overlay="light" className="py-16 md:py-20">
-        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div className={`${SPACING.container.maxWidth} ${SPACING.container.margin} ${SPACING.container.padding}`}>
           {/* Inspirational Quote */}
           <div className="text-center mb-12">
             <p className="text-lg md:text-xl font-light text-muted-foreground italic max-w-3xl mx-auto">

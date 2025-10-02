@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { DESIGN_SYSTEM } from '@/lib/design-system'
+import { DESIGN_SYSTEM } from '../lib/design-system'
 
 interface BackgroundSystemProps {
   variant?: 'hero' | 'primary' | 'secondary' | 'accent' | 'dark'
