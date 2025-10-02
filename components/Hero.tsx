@@ -2,113 +2,73 @@
 
 import Image from 'next/image'
 import { motion } from 'framer-motion'
-import BackgroundSystem from './BackgroundSystem'
-import { DESIGN_SYSTEM } from '../lib/design-system'
-import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING, ANIMATIONS } from '../lib/design-constants'
 
 export default function Hero() {
-  const letterVariants = {
-    hidden: ANIMATIONS.fadeIn.initial,
-    visible: (i: number) => ({
-      ...ANIMATIONS.fadeIn.animate,
-      transition: {
-        duration: ANIMATIONS.fadeIn.transition.duration,
-        ease: ANIMATIONS.fadeIn.transition.ease as any,
-        delay: i * 0.1
-      }
-    })
-  }
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 1.2
-      }
-    }
-  }
-
-  const itemVariants = {
-    hidden: ANIMATIONS.fadeIn.initial,
-    visible: {
-      ...ANIMATIONS.fadeIn.animate,
-      transition: {
-        duration: ANIMATIONS.fadeIn.transition.duration,
-        ease: ANIMATIONS.fadeIn.transition.ease as any
-      }
-    }
-  }
-
   return (
-    <section id="hero" className="relative min-h-screen">
-      {/* Sophisticated Background with Geometric Pattern */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-slate-100">
-        {/* Geometric Pattern Overlay */}
-        <div className="absolute inset-0 opacity-[0.03]">
-          <div className="grid grid-cols-12 gap-4 h-full">
-            {Array.from({ length: 144 }).map((_, i) => (
-              <div key={i} className="bg-slate-900 rounded-sm" />
-            ))}
-          </div>
+    <section id="hero" className="relative min-h-screen bg-[#FDF7F5]">
+      {/* Sophisticated Background Pattern */}
+      <div className="absolute inset-0 opacity-[0.02]">
+        <div className="grid grid-cols-8 gap-8 h-full">
+          {Array.from({ length: 64 }).map((_, i) => (
+            <div key={i} className="bg-[#5C4F4A] rounded-sm" />
+          ))}
         </div>
-        
-        {/* Subtle Gradient Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-br from-orange-500/5 via-transparent to-amber-500/5" />
-        <div className="absolute inset-0 bg-gradient-to-t from-white/80 via-transparent to-transparent" />
       </div>
 
       {/* Main Content Container */}
       <div className="relative z-10 min-h-screen flex items-center">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             
             {/* Left Column - Text Content */}
             <motion.div 
-              className="space-y-8"
+              className="space-y-12"
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             >
               {/* Section Number */}
               <motion.div 
-                className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-slate-500"
+                className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-[#5C4F4A]"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                <div className="w-8 h-px bg-gradient-to-r from-primary to-transparent" />
+                <div className="w-8 h-px bg-gradient-to-r from-[#F4A460] to-transparent" />
                 <span>01</span>
-                <div className="w-8 h-px bg-gradient-to-l from-primary to-transparent" />
+                <div className="w-8 h-px bg-gradient-to-l from-[#F4A460] to-transparent" />
               </motion.div>
 
-              {/* Main Headline - Silvana's Authentic Typography */}
+              {/* Main Headline - Sophisticated Typography */}
               <motion.div 
-                className="space-y-2"
+                className="space-y-4"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
               >
-                <h1 className="hero-experience">EXPERIENCE</h1>
-                <h2 className="hero-architect">ARCHITECT</h2>
+                <h1 className="text-[8rem] md:text-[10rem] lg:text-[12rem] font-light leading-[0.8] tracking-[-0.02em] text-[#5C4F4A]">
+                  EXPERIENCE
+                </h1>
+                <h2 className="text-[6rem] md:text-[8rem] lg:text-[10rem] font-light leading-[0.85] tracking-[-0.025em] text-[#2C2C2C]">
+                  ARCHITECT
+                </h2>
               </motion.div>
 
               {/* Sophisticated Subtitle */}
               <motion.div 
-                className="mt-8 max-w-2xl"
+                className="mt-12 max-w-2xl"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.0, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
               >
-                <p className="text-2xl md:text-3xl font-light leading-[1.4] text-neutral-700 mb-6">
+                <p className="text-2xl md:text-3xl font-light leading-[1.6] text-[#5C4F4A] mb-8">
                   Transforming business vision into human experiences—where strategic design meets operational excellence and technological possibility.
                 </p>
-                <div className="flex items-center gap-4 text-sm font-medium text-neutral-500 uppercase tracking-[0.15em]">
+                <div className="flex items-center gap-6 text-sm font-medium text-[#5C4F4A] uppercase tracking-[0.15em]">
                   <span>Strategic Design</span>
-                  <div className="w-8 h-px bg-gradient-to-r from-primary to-transparent"></div>
+                  <div className="w-8 h-px bg-gradient-to-r from-[#F4A460] to-transparent"></div>
                   <span>Experience Architecture</span>
-                  <div className="w-8 h-px bg-gradient-to-r from-primary to-transparent"></div>
+                  <div className="w-8 h-px bg-gradient-to-r from-[#F4A460] to-transparent"></div>
                   <span>Digital Transformation</span>
                 </div>
               </motion.div>
@@ -120,24 +80,19 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.0, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
               >
-                      <motion.a
-                        href="#projects"
-                        className="group relative inline-flex items-center justify-center px-10 py-4 bg-[#F4A460] text-white font-medium rounded-2xl transition-all duration-500 hover:bg-[#E67E4D] hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                      >
-                        <span className="relative z-10">View My Work</span>
-                        <div className="absolute inset-0 bg-gradient-to-r from-[#F5B7B1] to-[#F8D7DA] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                        <motion.div 
-                          className="absolute inset-0 bg-white/20 scale-0 group-hover:scale-100 transition-transform duration-500"
-                          initial={{ scale: 0 }}
-                          whileHover={{ scale: 1 }}
-                        />
-                      </motion.a>
+                <motion.a
+                  href="#projects"
+                  className="group relative inline-flex items-center justify-center px-12 py-4 bg-[#F4A460] text-white font-medium rounded-2xl transition-all duration-500 hover:bg-[#E67E4D] hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                >
+                  <span className="relative z-10">View My Work</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-[#F5B7B1] to-[#F8D7DA] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </motion.a>
                 
                 <motion.a
                   href="#about"
-                  className="group inline-flex items-center justify-center px-10 py-4 text-[#2C2C2C] font-medium border-2 border-[#E5E5E5] rounded-2xl transition-all duration-500 hover:border-[#F4A460] hover:text-[#F4A460] hover:shadow-xl hover:-translate-y-2"
+                  className="group inline-flex items-center justify-center px-12 py-4 text-[#5C4F4A] font-medium border-2 border-[#E5E5E5] rounded-2xl transition-all duration-500 hover:border-[#F4A460] hover:text-[#F4A460] hover:shadow-xl hover:-translate-y-2"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
@@ -176,12 +131,12 @@ export default function Hero() {
                   />
                   
                   {/* Overlay Gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#2C2C2C]/20 via-transparent to-transparent" />
                 </div>
 
                 {/* Decorative Elements */}
-                <div className="absolute -top-4 -right-4 w-24 h-24 bg-orange-500/10 rounded-full blur-xl" />
-                <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-amber-500/10 rounded-full blur-xl" />
+                <div className="absolute -top-6 -right-6 w-24 h-24 bg-[#F4A460]/10 rounded-full blur-xl" />
+                <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-[#F5B7B1]/10 rounded-full blur-xl" />
               </div>
             </motion.div>
           </div>
@@ -196,7 +151,7 @@ export default function Hero() {
         transition={{ duration: 0.6, delay: 1.2 }}
       >
         <motion.div 
-          className="flex flex-col items-center gap-2 text-slate-400"
+          className="flex flex-col items-center gap-2 text-[#5C4F4A]"
           animate={{ y: [0, 8, 0] }}
           transition={{ 
             duration: 2,
@@ -204,8 +159,8 @@ export default function Hero() {
             ease: "easeInOut"
           }}
         >
-                <div className="w-px h-8 bg-[#E5E5E5]" />
-                <div className="w-1.5 h-1.5 rounded-full bg-[#F4A460]" />
+          <div className="w-px h-8 bg-[#E5E5E5]" />
+          <div className="w-1.5 h-1.5 rounded-full bg-[#F4A460]" />
         </motion.div>
       </motion.div>
     </section>
