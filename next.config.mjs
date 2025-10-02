@@ -17,4 +17,4 @@ const nextConfig = {
   },
 }
 
-export default nextConfig
+export default nextConfig// Force deployment Thu Oct  2 14:57:42 CEST 2025
