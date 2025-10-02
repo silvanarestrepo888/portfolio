@@ -302,11 +302,12 @@
 
 /* LANDOR PREMIUM TYPOGRAPHY SYSTEM - ULTIMATE SOPHISTICATION */
 
-/* Import Premium Fonts with Perfect Loading */
+/* Silvana's Authentic Font System */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
 
 /* HEADING SYSTEM - Sophisticated Hierarchy */
 h1, h2, h3, h4, h5, h6 {
@@ -320,23 +321,30 @@ h1, h2, h3, h4, h5, h6 {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* H1 - Hero/Display Headlines - Maximum Sophistication */
+/* H1 - Silvana's Hero Typography - Beautiful Gradient Effect */
 h1 {
-  font-size: clamp(4rem, 10vw, 10rem);
-  font-weight: 200;
-  letter-spacing: -0.04em;
-  line-height: 0.85;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(5rem, 12vw, 12rem);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 0.8;
   font-style: normal;
-  text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  background: linear-gradient(135deg, #F4A460 0%, #F5B7B1 50%, #F8D7DA 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
 }
 
-/* H2 - Section Headlines - Elegant Presence */
+/* H2 - Silvana's "ARCHITECT" Typography - Dark Charcoal */
 h2 {
-  font-size: clamp(3rem, 8vw, 8rem);
-  font-weight: 200;
-  letter-spacing: -0.035em;
-  line-height: 0.9;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(4rem, 10vw, 10rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 0.85;
   font-style: normal;
+  color: #2C2C2C;
 }
 
 /* H3 - Subsection Headlines - Refined Authority */
@@ -463,11 +471,11 @@ strong, .bold {
   text-rendering: optimizeLegibility;
 }
 
-/* PREMIUM TYPOGRAPHY UTILITIES */
+/* SILVANA'S AUTHENTIC TYPOGRAPHY UTILITIES */
 .font-display {
-  font-family: 'Playfair Display', serif;
-  font-weight: 200;
-  letter-spacing: -0.03em;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  letter-spacing: -0.02em;
 }
 
 .font-body {
@@ -477,9 +485,31 @@ strong, .bold {
 }
 
 .font-serif {
-  font-family: 'Source Serif Pro', serif;
-  font-weight: 300;
+  font-family: 'Crimson Text', serif;
+  font-weight: 400;
   letter-spacing: 0.005em;
+}
+
+/* Silvana's Hero Typography Classes */
+.hero-experience {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(5rem, 12vw, 12rem);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 0.8;
+  background: linear-gradient(135deg, #F4A460 0%, #F5B7B1 50%, #F8D7DA 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-architect {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(4rem, 10vw, 10rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 0.85;
+  color: #2C2C2C;
 }
 
 .safe-y {

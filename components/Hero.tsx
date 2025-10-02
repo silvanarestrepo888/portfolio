@@ -78,21 +78,21 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                <div className="w-8 h-px bg-gradient-to-r from-orange-500 to-transparent" />
+                <div className="w-8 h-px bg-gradient-to-r from-primary to-transparent" />
                 <span>01</span>
-                <div className="w-8 h-px bg-gradient-to-l from-orange-500 to-transparent" />
+                <div className="w-8 h-px bg-gradient-to-l from-primary to-transparent" />
               </motion.div>
 
-              {/* Main Headline - Landor Sophistication */}
-              <motion.h1 
-                className="text-7xl md:text-8xl lg:text-9xl font-light leading-[0.85] tracking-[-0.02em] text-neutral-900"
+              {/* Main Headline - Silvana's Authentic Typography */}
+              <motion.div 
+                className="space-y-2"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
               >
-                <span className="block font-extralight">Experience</span>
-                <span className="block font-light text-primary mt-2">Architect</span>
-              </motion.h1>
+                <h1 className="hero-experience">EXPERIENCE</h1>
+                <h2 className="hero-architect">ARCHITECT</h2>
+              </motion.div>
 
               {/* Sophisticated Subtitle */}
               <motion.div 
@@ -120,24 +120,24 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.0, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
               >
-                <motion.a
-                  href="#projects"
-                  className="group relative inline-flex items-center justify-center px-10 py-4 bg-primary text-white font-medium rounded-2xl transition-all duration-500 hover:bg-primary-dark hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <span className="relative z-10">View My Work</span>
-                  <div className="absolute inset-0 bg-gradient-to-r from-primary-light to-primary-dark opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <motion.div 
-                    className="absolute inset-0 bg-white/20 scale-0 group-hover:scale-100 transition-transform duration-500"
-                    initial={{ scale: 0 }}
-                    whileHover={{ scale: 1 }}
-                  />
-                </motion.a>
+                      <motion.a
+                        href="#projects"
+                        className="group relative inline-flex items-center justify-center px-10 py-4 bg-[#F4A460] text-white font-medium rounded-2xl transition-all duration-500 hover:bg-[#E67E4D] hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                      >
+                        <span className="relative z-10">View My Work</span>
+                        <div className="absolute inset-0 bg-gradient-to-r from-[#F5B7B1] to-[#F8D7DA] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <motion.div 
+                          className="absolute inset-0 bg-white/20 scale-0 group-hover:scale-100 transition-transform duration-500"
+                          initial={{ scale: 0 }}
+                          whileHover={{ scale: 1 }}
+                        />
+                      </motion.a>
                 
                 <motion.a
                   href="#about"
-                  className="group inline-flex items-center justify-center px-10 py-4 text-neutral-700 font-medium border-2 border-neutral-300 rounded-2xl transition-all duration-500 hover:border-primary hover:text-primary hover:shadow-xl hover:-translate-y-2"
+                  className="group inline-flex items-center justify-center px-10 py-4 text-[#2C2C2C] font-medium border-2 border-[#E5E5E5] rounded-2xl transition-all duration-500 hover:border-[#F4A460] hover:text-[#F4A460] hover:shadow-xl hover:-translate-y-2"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
@@ -204,8 +204,8 @@ export default function Hero() {
             ease: "easeInOut"
           }}
         >
-          <div className="w-px h-8 bg-slate-300" />
-          <div className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+                <div className="w-px h-8 bg-[#E5E5E5]" />
+                <div className="w-1.5 h-1.5 rounded-full bg-[#F4A460]" />
         </motion.div>
       </motion.div>
     </section>
