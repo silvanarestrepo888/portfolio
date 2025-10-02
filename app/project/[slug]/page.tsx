@@ -106,11 +106,6 @@ async function getProjectFromParams(slug: string) {
   return project
 }
 
-export async function generateStaticParams() {
-  return Object.keys(projects).map((slug) => ({
-    slug: slug,
-  }))
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata | undefined> {
   const { slug } = await params

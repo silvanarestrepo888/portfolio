@@ -154,11 +154,6 @@ const projects: Record<string, ProjectData> = {
   }
 }
 
-export async function generateStaticParams() {
-  return Object.keys(projects).map((slug) => ({
-    slug: slug,
-  }))
-}
 
 interface Props {
   params: {
