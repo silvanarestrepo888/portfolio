@@ -10,210 +10,147 @@ import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from 
 
 export default function About() {
   return (
-    <section id="about" className="relative">
-      <BackgroundSystem variant="primary" overlay="light" className={SPACING.section.padding}>
-        <div className={`${SPACING.container.margin} ${SPACING.container.maxWidth} relative ${SPACING.container.padding}`}>
+    <section id="about" className="relative py-20 md:py-24 lg:py-32">
+      {/* Background with subtle pattern */}
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-slate-100">
+        <div className="absolute inset-0 opacity-[0.02]">
+          <div className="grid grid-cols-8 gap-8 h-full">
+            {Array.from({ length: 64 }).map((_, i) => (
+              <div key={i} className="bg-slate-900 rounded-sm" />
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         {/* Section Header */}
-        <AnimatedSection delay={0.2} className="mb-16 md:mb-20 text-center">
+        <motion.div 
+          className="text-center mb-16 md:mb-20"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+        >
           <motion.div 
-            className="inline-flex items-center gap-6 text-sm font-light tracking-widest uppercase text-muted-foreground/80 mb-8"
-            initial={{ scale: 0.8, opacity: 0 }}
-            whileInView={{ scale: 1, opacity: 1 }}
+            className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-slate-500 mb-8"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <motion.div 
-              className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"
-              initial={{ scaleX: 0 }}
-              whileInView={{ scaleX: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.3 }}
-            />
-            <motion.span 
-              className="px-4 py-1 border border-orange-500/20 rounded-full bg-orange-500/5"
-              initial={{ scale: 0, rotate: -180 }}
-              whileInView={{ scale: 1, rotate: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-            >
-              01
-            </motion.span>
-            <motion.div 
-              className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"
-              initial={{ scaleX: 0 }}
-              whileInView={{ scaleX: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.3 }}
-            />
+            <div className="w-8 h-px bg-gradient-to-r from-orange-500 to-transparent" />
+            <span>02</span>
+            <div className="w-8 h-px bg-gradient-to-l from-orange-500 to-transparent" />
           </motion.div>
+          
           <motion.h2
-            className={`font-serif ${FONT_WEIGHTS.extralight} text-center ${LETTER_SPACING.custom.heading} mb-6 text-foreground ${FONT_SIZES['7xl']}`}
-            initial={{ y: 50, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
+            className="text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-slate-900 mb-6"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             About me
           </motion.h2>
-        </AnimatedSection>
+        </motion.div>
 
         {/* Main Content Grid */}
-        <div className="grid items-center max-w-6xl mx-auto lg:grid-cols-[1fr_1.2fr] gap-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
           {/* Text Content */}
-          <StaggeredContainer className="flex flex-col items-start lg:pr-8 gap-8" staggerDelay={0.15}>
-            <AnimatedSection direction="left" delay={0.3}>
-              <div className="flex flex-col items-start gap-6">
-                <motion.p 
-                  className="text-foreground text-lg font-normal leading-relaxed tracking-wide"
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: 0.5 }}
-                >
-                  I believe the most compelling stories begin with <motion.em 
-                    className="font-serif italic"
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.4, delay: 0.8 }}
-                  >
-                    curiosity
-                  </motion.em>—a spark that has carried me across continents blending perspectives from anthropology to business, innovation to experience design.
-                </motion.p>
-                <motion.p 
-                  className="text-foreground text-lg font-normal leading-relaxed tracking-wide"
-                  initial={{ opacity: 0, x: -30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: 0.7 }}
-                >
-                  At my core, I am an <motion.strong 
-                    className="font-serif font-medium"
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.4, delay: 1 }}
-                  >
-                    architect of invisible systems
-                  </motion.strong>, designing experiences that touch the human soul.
-                </motion.p>
-              </div>
-            </AnimatedSection>
+          <motion.div 
+            className="space-y-8"
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
+            {/* Main Description */}
+            <motion.p 
+              className="text-lg md:text-xl font-light leading-relaxed text-slate-600"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+            >
+              I believe the most compelling stories begin with <em className="font-serif italic text-orange-500">curiosity</em>—the kind that questions the status quo and imagines what could be. As an Experience Architect, I transform business vision into human experiences that resonate, inspire, and drive meaningful change.
+            </motion.p>
 
-            {/* Quote Block */}
-            <AnimatedSection direction="up" delay={0.6}>
-              <motion.div 
-                className="relative px-6 py-8 glass-morphism rounded-2xl border-l-4 border-orange-500"
-                whileHover={{ 
-                  scale: 1.02,
-                  boxShadow: "0 10px 30px rgba(0,0,0,0.1)"
-                }}
-                transition={{ duration: 0.3 }}
-              >
-                <motion.blockquote 
-                  className="mb-4 text-foreground text-lg font-light leading-[1.8] tracking-[0.025em] font-serif italic"
-                  initial={{ opacity: 0 }}
-                  whileInView={{ opacity: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.8, delay: 0.8 }}
-                >
-                  "The art of MY CRAFT lies in listening to the unspoken, seeing the invisible, and touching the intangible essence of human desire."
-                </motion.blockquote>
-                <motion.div 
-                  className="text-sm font-sans font-medium tracking-wider uppercase text-muted-foreground"
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: 1.2 }}
-                >
-                  — Silvana
-                </motion.div>
-              </motion.div>
-            </AnimatedSection>
-
-            <AnimatedSection direction="left" delay={0.8}>
-              <p className="text-foreground text-lg font-normal leading-[1.65] tracking-[0.025em]">
-                From wellness platforms to AI-driven systems empowering 31,000+ developers worldwide—my mission remains: <em className="font-serif italic">connecting strategic goals with human perspective</em>.
-              </p>
-            </AnimatedSection>
-          </StaggeredContainer>
-
-          {/* Portrait Image */}
-          <AnimatedSection direction="right" delay={0.5} className="flex justify-center relative lg:pl-8">
+            {/* Key Points */}
             <motion.div 
-              className="relative w-full max-w-[500px] group"
-              initial={{ scale: 0.8, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
+              className="space-y-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.6 }}
             >
-              {/* Decorative Grid Background */}
-              <motion.div 
-                className="absolute -inset-8 opacity-10"
-                initial={{ opacity: 0, rotate: -10 }}
-                whileInView={{ opacity: 0.1, rotate: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 1, delay: 0.8 }}
-              >
-                <div className="grid grid-cols-4 h-full gap-2">
-                  {Array.from({ length: 16 }).map((_, i) => (
-                    <motion.div
-                      key={i}
-                      className="bg-primary/20 rounded-sm"
-                      initial={{ scale: 0, rotate: 90 }}
-                      whileInView={{ scale: 1, rotate: 0 }}
-                      viewport={{ once: true }}
-                      transition={{
-                        duration: 0.4,
-                        delay: 0.8 + (i * 0.05),
-                        ease: "easeOut"
-                      }}
-                    />
-                  ))}
-                </div>
-              </motion.div>
-
-              {/* Glow Effect */}
-              <motion.div 
-                className="absolute -inset-6 bg-gradient-to-r from-primary/10 via-primary/5 to-primary/10 rounded-3xl blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"
-                whileHover={{ opacity: 1 }}
-              />
-
-              {/* Portrait Container */}
-              <motion.div 
-                className="relative aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl"
-                whileHover={{ 
-                  scale: 1.05,
-                  rotateY: 5,
-                  rotateX: 5
-                }}
-                transition={{ duration: 0.3 }}
-                style={{ transformStyle: "preserve-3d" }}
-              >
-                <motion.div
-                  initial={{ scale: 1.2, opacity: 0 }}
-                  whileInView={{ scale: 1, opacity: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1.2, delay: 1 }}
-                >
-                  <Image
-                    src="/silvana-portrait-transparent.png"
-                    alt="A portrait of Silvana Restrepo with a transparent background."
-                    fill
-                    className="object-cover transition-all duration-700 group-hover:scale-105 filter group-hover:saturate-110"
-                    sizes="(max-width: 768px) 100vw, 400px"
-                  />
-                </motion.div>
-                <motion.div 
-                  className="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"
-                  whileHover={{ opacity: 1 }}
-                />
-              </motion.div>
+              <div className="flex items-start gap-4">
+                <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
+                <p className="text-slate-600 leading-relaxed">
+                  <strong className="text-slate-900">Strategic Vision:</strong> I help organizations define their purpose and translate it into actionable strategies that align teams and drive results.
+                </p>
+              </div>
+              
+              <div className="flex items-start gap-4">
+                <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
+                <p className="text-slate-600 leading-relaxed">
+                  <strong className="text-slate-900">Human-Centered Design:</strong> Every solution starts with understanding the people who will use it, ensuring experiences that feel intuitive and meaningful.
+                </p>
+              </div>
+              
+              <div className="flex items-start gap-4">
+                <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 flex-shrink-0" />
+                <p className="text-slate-600 leading-relaxed">
+                  <strong className="text-slate-900">Operational Excellence:</strong> I bridge the gap between strategy and execution, creating systems that deliver consistent, high-quality experiences.
+                </p>
+              </div>
             </motion.div>
-          </AnimatedSection>
+
+            {/* CTA */}
+            <motion.div 
+              className="pt-4"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.8 }}
+            >
+              <motion.a
+                href="#projects"
+                className="inline-flex items-center gap-2 text-orange-500 font-medium hover:text-orange-600 transition-colors duration-300"
+                whileHover={{ x: 4 }}
+              >
+                View my work
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </motion.a>
+            </motion.div>
+          </motion.div>
+
+          {/* Image Content */}
+          <motion.div 
+            className="relative"
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+          >
+            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+              <Image
+                src="/silvana-portrait-transparent.png"
+                alt="Silvana Restrepo - Experience Architect"
+                fill
+                className="object-cover object-center"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 via-transparent to-transparent" />
+            </div>
+            
+            {/* Decorative Elements */}
+            <div className="absolute -top-6 -right-6 w-24 h-24 bg-orange-500/10 rounded-full blur-xl" />
+            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-amber-500/10 rounded-full blur-xl" />
+          </motion.div>
         </div>
-        </div>
-      </BackgroundSystem>
+      </div>
     </section>
   )
 }

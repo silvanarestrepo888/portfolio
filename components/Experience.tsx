@@ -1,3 +1,6 @@
+'use client'
+
+import { motion } from 'framer-motion'
 import BackgroundSystem from './BackgroundSystem'
 
 export default function Experience() {
@@ -41,60 +44,91 @@ export default function Experience() {
   ]
 
   return (
-    <section id="experience" className="relative">
-      <BackgroundSystem variant="secondary" overlay="light" className="py-20 md:py-24 lg:py-32">
-        <div className="max-w-6xl mx-auto px-8 sm:px-12 md:px-16 lg:px-24 xl:px-32">
-          {/* Section Header */}
-          <div className="mb-16 md:mb-20 text-center">
-            <div className="inline-flex items-center gap-6 text-sm font-light tracking-[0.3em] uppercase text-muted-foreground/80 mb-8">
-              <div className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"></div>
-              <span className="px-4 py-1 border border-orange-500/20 rounded-full bg-orange-500/5">03</span>
-              <div className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"></div>
-            </div>
-            <h2 className="font-serif font-extralight text-center tracking-[-0.03em] mb-6 text-foreground text-5xl md:text-6xl lg:text-7xl">
-              Professional Journey
-            </h2>
-            <p className="text-xl font-light leading-relaxed max-w-3xl mx-auto text-muted-foreground/90">
-              Some of the hats I have worn over more than 20 years of non-stop continuous upscaling, reinventing, evolving, and reimagining business, brands, and teams.
-            </p>
-          </div>
-
-          {/* Timeline */}
-          <div className="relative">
-            <div className="relative">
-              {/* Central Timeline Line */}
-              <div className="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-border to-transparent transform -translate-x-1/2"></div>
-              
-              {/* Experience Items */}
-              <div className="space-y-2">
-                {experiences.map((exp, index) => (
-                  <div key={index} className={`relative ${index % 2 === 0 ? 'md:pr-[50%]' : 'md:pl-[50%] md:text-right'}`}>
-                    <div className="relative p-6 rounded-2xl transition-all duration-300 bg-transparent hover:bg-muted/20">
-                      <span className="inline-block text-xs font-semibold tracking-wider text-primary uppercase mb-3">
-                        {exp.years}
-                      </span>
-                      <h3 className="text-xl font-semibold text-foreground mb-1">
-                        {exp.role}
-                      </h3>
-                      <p className="text-sm font-medium text-muted-foreground mb-3">
-                        {exp.company}
-                      </p>
-                      <p className="text-sm leading-relaxed text-foreground/80 overflow-hidden" style={{ opacity: 0, height: 0 }}>
-                        {exp.description}
-                      </p>
-                      
-                      {/* Timeline Dot */}
-                      <div className={`absolute top-8 ${index % 2 === 0 ? 'right-0 md:-right-[1px]' : 'left-0 md:-left-[1px]'} transform translate-x-1/2`}>
-                        <div className="w-3 h-3 rounded-full transition-all duration-300 bg-orange-500"></div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
+    <section id="experience" className="relative py-20 md:py-24 lg:py-32">
+      {/* Background with subtle pattern */}
+      <div className="absolute inset-0 bg-gradient-to-br from-white via-slate-50 to-slate-100">
+        <div className="absolute inset-0 opacity-[0.02]">
+          <div className="grid grid-cols-4 gap-4 h-full">
+            {Array.from({ length: 16 }).map((_, i) => (
+              <div key={i} className="bg-slate-900 rounded-sm" />
+            ))}
           </div>
         </div>
-      </BackgroundSystem>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
+        {/* Section Header */}
+        <motion.div 
+          className="text-center mb-16 md:mb-20"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+        >
+          <motion.div 
+            className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-slate-500 mb-8"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            <div className="w-8 h-px bg-gradient-to-r from-orange-500 to-transparent" />
+            <span>04</span>
+            <div className="w-8 h-px bg-gradient-to-l from-orange-500 to-transparent" />
+          </motion.div>
+          
+          <motion.h2
+            className="text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-slate-900 mb-6"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+          >
+            Professional Journey
+          </motion.h2>
+          
+          <motion.p 
+            className="text-xl md:text-2xl font-light leading-relaxed text-slate-600 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+          >
+            Some of the hats I have worn over more than 20 years of non-stop continuous upscaling, reinventing, evolving, and reimagining business, brands, and teams.
+          </motion.p>
+        </motion.div>
+
+        {/* Experience Timeline */}
+        <div className="max-w-4xl mx-auto">
+          <div className="space-y-8">
+            {experiences.map((exp, index) => (
+              <motion.div
+                key={index}
+                className="relative"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: index * 0.1 }}
+              >
+                <div className="flex items-start gap-6">
+                  {/* Timeline Dot */}
+                  <div className="flex-shrink-0 w-4 h-4 bg-orange-500 rounded-full mt-2" />
+                  
+                  {/* Content */}
+                  <div className="flex-1">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
+                      <h3 className="text-xl font-semibold text-slate-900">{exp.role}</h3>
+                      <span className="text-sm font-medium text-orange-500">{exp.years}</span>
+                    </div>
+                    <p className="text-lg font-medium text-slate-600 mb-3">{exp.company}</p>
+                    <p className="text-slate-600 leading-relaxed">{exp.description}</p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </div>
     </section>
   )
 }

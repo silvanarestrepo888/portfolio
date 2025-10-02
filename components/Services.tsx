@@ -1,3 +1,6 @@
+'use client'
+
+import { motion } from 'framer-motion'
 import BackgroundSystem from './BackgroundSystem'
 import { Target, Users, Lightbulb, BarChart3 } from 'lucide-react'
 
@@ -36,90 +39,107 @@ export default function Services() {
   ]
 
   return (
-    <section id="services" className="relative">
-      <BackgroundSystem variant="primary" overlay="medium" className="py-16 md:py-20">
-        <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12 relative">
-        {/* Section Header */}
-        <div className="mb-16 md:mb-20 text-center">
-          <div className="inline-flex items-center gap-6 text-sm font-light tracking-[0.3em] uppercase text-muted-foreground/80 mb-8">
-            <div className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"></div>
-            <span className="px-4 py-1 border border-orange-500/20 rounded-full bg-orange-500/5">04</span>
-            <div className="w-16 h-px bg-gradient-to-r from-transparent via-orange-500/40 to-transparent"></div>
+    <section id="services" className="relative py-20 md:py-24 lg:py-32">
+      {/* Background with subtle pattern */}
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-slate-100">
+        <div className="absolute inset-0 opacity-[0.02]">
+          <div className="grid grid-cols-5 gap-5 h-full">
+            {Array.from({ length: 25 }).map((_, i) => (
+              <div key={i} className="bg-slate-900 rounded-sm" />
+            ))}
           </div>
-          <h2 className="font-serif font-extralight text-center tracking-[-0.03em] mb-6 text-foreground text-5xl md:text-6xl lg:text-7xl">
-            Services
-          </h2>
-          <p className="text-xl font-light leading-relaxed max-w-3xl mx-auto text-muted-foreground/90">
-            Strategic consulting services designed to accelerate innovation and drive meaningful business transformation.
-          </p>
         </div>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
+        {/* Section Header */}
+        <motion.div 
+          className="text-center mb-16 md:mb-20"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+        >
+          <motion.div 
+            className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-slate-500 mb-8"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            <div className="w-8 h-px bg-gradient-to-r from-orange-500 to-transparent" />
+            <span>05</span>
+            <div className="w-8 h-px bg-gradient-to-l from-orange-500 to-transparent" />
+          </motion.div>
+          
+          <motion.h2
+            className="text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-slate-900 mb-6"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+          >
+            Services
+          </motion.h2>
+          
+          <motion.p 
+            className="text-xl md:text-2xl font-light leading-relaxed text-slate-600 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+          >
+            Strategic consulting services designed to accelerate innovation and drive meaningful business transformation.
+          </motion.p>
+        </motion.div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
-            <div key={index} className="group">
-              <div className="bg-background/80 backdrop-blur-sm border border-border/50 rounded-2xl p-8 lg:p-10 shadow-lg hover:shadow-xl transition-all duration-300 hover:border-border/80 hover:scale-[1.02] h-full">
-                {/* Service Header */}
-                <div className="mb-6">
-                  <div className="flex items-center gap-4 mb-4">
-                    <div className="w-10 h-10 bg-orange-500/10 border border-orange-500/20 rounded-xl flex items-center justify-center">
-                      {index === 0 && <Target className="w-5 h-5 text-orange-500" />}
-                      {index === 1 && <Users className="w-5 h-5 text-orange-500" />}
-                      {index === 2 && <Lightbulb className="w-5 h-5 text-orange-500" />}
-                      {index === 3 && <BarChart3 className="w-5 h-5 text-orange-500" />}
-                    </div>
-                    <div className="w-16 h-px bg-gradient-to-r from-orange-500/30 to-transparent"></div>
-                  </div>
-                  <h3 className="text-2xl md:text-3xl font-serif font-light text-foreground mb-4 group-hover:text-primary transition-colors">
-                    {service.title}
-                  </h3>
+            <motion.div
+              key={index}
+              className="group relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: index * 0.1 }}
+              whileHover={{ y: -8 }}
+            >
+              <div className="p-8">
+                {/* Service Icon */}
+                <div className="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center mb-6">
+                  {index === 0 && <Target className="w-6 h-6 text-orange-500" />}
+                  {index === 1 && <Users className="w-6 h-6 text-orange-500" />}
+                  {index === 2 && <Lightbulb className="w-6 h-6 text-orange-500" />}
+                  {index === 3 && <BarChart3 className="w-6 h-6 text-orange-500" />}
+                  {index === 4 && <Target className="w-6 h-6 text-orange-500" />}
+                  {index === 5 && <BarChart3 className="w-6 h-6 text-orange-500" />}
                 </div>
+                
+                {/* Service Title */}
+                <h3 className="text-xl font-semibold text-slate-900 mb-4 group-hover:text-orange-500 transition-colors duration-300">
+                  {service.title}
+                </h3>
 
                 {/* Service Description */}
-                <p className="text-foreground/80 leading-relaxed mb-8">
+                <p className="text-slate-600 leading-relaxed mb-6">
                   {service.description}
                 </p>
-
+                
                 {/* Service Features */}
-                <div className="space-y-3">
-                  <h4 className="text-sm font-medium text-foreground/70 tracking-[0.1em] uppercase">
-                    Key Capabilities
-                  </h4>
-                  <div className="grid grid-cols-2 gap-2">
-                    {service.features.map((feature, featureIndex) => (
-                      <div key={featureIndex} className="flex items-center gap-2">
-                        <div className="w-1.5 h-1.5 rounded-full bg-orange-500/60"></div>
-                        <span className="text-sm text-foreground/70 font-light">
-                          {feature}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
+                <div className="space-y-2">
+                  {service.features.map((feature, featureIndex) => (
+                    <div key={featureIndex} className="flex items-center gap-2">
+                      <div className="w-1.5 h-1.5 bg-orange-500 rounded-full" />
+                      <span className="text-sm text-slate-500">{feature}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
-
-        {/* Call to Action */}
-        <div className="mt-20 text-center">
-          <div className="bg-background/80 backdrop-blur-sm border border-border/50 rounded-2xl p-12 lg:p-16 shadow-lg">
-            <h3 className="text-3xl md:text-4xl font-serif font-light text-foreground mb-6">
-              Ready to Transform Your Vision?
-            </h3>
-            <p className="text-lg text-foreground/80 leading-relaxed max-w-2xl mx-auto mb-8">
-              Let's collaborate to design experiences that resonate with your users and drive sustainable business growth.
-            </p>
-            <a 
-              href="#footer" 
-              className="inline-flex items-center justify-center px-8 py-4 bg-orange-500 text-white font-medium rounded-xl transition-all duration-200 hover:bg-orange-600 hover:scale-105 shadow-lg hover:shadow-xl"
-            >
-              Start a Conversation
-            </a>
-          </div>
-        </div>
-        </div>
-      </BackgroundSystem>
+      </div>
     </section>
   )
 }
