@@ -1,0 +1,451 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Modern Gradient Utilities */
+  .gradient-primary {
+    background: linear-gradient(135deg, #E67E4D 0%, #D2691E 50%, #F4A460 100%);
+  }
+  
+  .gradient-secondary {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #D2B48C 100%);
+  }
+  
+  .gradient-tertiary {
+    background: linear-gradient(135deg, #F5F1EE 0%, #F8F4F1 50%, #F2EDEA 100%);
+  }
+  
+  .gradient-text-primary {
+    background: linear-gradient(135deg, #E67E4D 0%, #D2691E 50%, #F4A460 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .gradient-text-secondary {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #D2B48C 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  /* Advanced Glass Morphism */
+  .glass-morphism {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  }
+  
+  .glass-morphism-dark {
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(20px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Modern Animation Utilities */
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 4s ease-in-out infinite;
+  }
+  
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientShift 4s ease infinite;
+  }
+  
+  /* Magnetic Effect */
+  .magnetic {
+    transition: transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  
+  .magnetic:hover {
+    transform: translateY(-4px) scale(1.02);
+  }
+  
+  /* Advanced Typography */
+  .text-stroke {
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.1);
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 20px rgba(147, 51, 234, 0.3);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@layer base {
+  :root {
+    /* Enhanced Color System */
+    --background: 0 0% 100%;
+    --foreground: 222 84% 5%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 84% 5%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 84% 5%;
+    --primary: 20 69% 60%; /* Coral - #E67E4D */
+    --primary-foreground: 0 0% 100%; /* White */
+    --secondary: 25 100% 30%; /* Saddle brown - #8B4513 */
+    --secondary-foreground: 0 0% 100%; /* White */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --body-contrast: 0 0% 10%; /* Dark gray for body text */
+    --accent: 0 84% 60%; /* Red accent */
+    --accent-foreground: 0 0% 100%; /* White */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 20 69% 60%; /* Coral ring for focus states */
+    
+    /* Sophisticated Brand Gradients */
+    --gradient-primary: linear-gradient(135deg, #E67E4D 0%, #D2691E 50%, #F4A460 100%);
+    --gradient-secondary: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #D2B48C 100%);
+    --gradient-tertiary: linear-gradient(135deg, #F5F1EE 0%, #F8F4F1 50%, #F2EDEA 100%);
+    
+    /* Enhanced Shadows */
+    --shadow-subtle: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-strong: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --shadow-dramatic: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    
+    /* Glass Morphism */
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 262 83% 58%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 262 83% 58%;
+  }
+  .dark {
+    /* Enhanced Dark Mode Colors */
+    --background: 222 84% 5%;
+    --foreground: 210 40% 98%;
+    --card: 222 84% 5%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 84% 5%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 20 69% 60%; /* Coral - same as light mode */
+    --primary-foreground: 0 0% 100%; /* White */
+    --secondary: 25 100% 30%; /* Saddle brown - same as light mode */
+    --secondary-foreground: 0 0% 100%; /* White */
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --body-contrast: 0 0% 90%; /* Light gray for dark mode body text */
+    --accent: 0 84% 60%; /* Red accent - same as light mode */
+    --accent-foreground: 0 0% 100%; /* White */
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 20 69% 60%; /* Coral ring for focus states */
+    
+    /* Dark Mode Brand Gradients */
+    --gradient-primary: linear-gradient(135deg, #E67E4D 0%, #D2691E 50%, #F4A460 100%);
+    --gradient-secondary: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #D2B48C 100%);
+    --gradient-tertiary: linear-gradient(135deg, #2A2A2A 0%, #1A1A1A 50%, #2A2A2A 100%);
+    
+    /* Enhanced Dark Shadows */
+    --shadow-subtle: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+    --shadow-strong: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+    --shadow-dramatic: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+    
+    /* Dark Glass Morphism */
+    --glass-bg: rgba(0, 0, 0, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    
+    --sidebar-background: 222 84% 5%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 262 83% 58%;
+    --sidebar-primary-foreground: 222 84% 5%;
+    --sidebar-accent: 217 33% 17%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217 33% 17%;
+    --sidebar-ring: 262 83% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-variation-settings: "opsz" auto;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* Enhanced Typography */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  
+  p {
+    color: hsl(var(--body-contrast));
+    line-height: 1.7;
+    text-wrap: pretty;
+  }
+  
+  /* Modern Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted/20;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/20 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/40;
+  }
+  
+  /* Enhanced Selection */
+  ::selection {
+    background: hsl(var(--primary) / 0.2);
+    color: hsl(var(--primary-foreground));
+  }
+  
+  /* Focus Styles */
+  *:focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+}
+
+/* SOPHISTICATED TYPOGRAPHY SYSTEM - Landor Excellence */
+
+/* Import Premium Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap');
+
+/* HEADING SYSTEM - Sophisticated Hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-feature-settings: "lnum" 1, "kern" 1;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  font-weight: 300;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* H1 - Hero/Display Headlines - Maximum Sophistication */
+h1 {
+  font-size: clamp(4rem, 10vw, 10rem);
+  font-weight: 200;
+  letter-spacing: -0.04em;
+  line-height: 0.85;
+  font-style: normal;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* H2 - Section Headlines - Elegant Presence */
+h2 {
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-weight: 200;
+  letter-spacing: -0.035em;
+  line-height: 0.9;
+  font-style: normal;
+}
+
+/* H3 - Subsection Headlines - Refined Authority */
+h3 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-style: normal;
+}
+
+/* H4 - Component Headlines - Sophisticated Detail */
+h4 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  font-style: normal;
+}
+
+/* H5 - Small Headlines - Elegant Precision */
+h5 {
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  font-style: normal;
+}
+
+/* H6 - Micro Headlines - Refined Micro-typography */
+h6 {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+  font-style: normal;
+}
+
+/* BODY TEXT SYSTEM - Premium Readability */
+p {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(1.125rem, 3vw, 1.25rem);
+  line-height: 1.75;
+  letter-spacing: 0.015em;
+  font-weight: 300;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Lead Paragraph - Sophisticated Introduction */
+.lead {
+  font-family: 'Source Serif Pro', serif;
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  font-weight: 300;
+  font-style: italic;
+  text-rendering: optimizeLegibility;
+}
+
+/* Small Text - Elegant Captions */
+small, .text-sm {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(0.875rem, 2.5vw, 1rem);
+  line-height: 1.6;
+  letter-spacing: 0.025em;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+}
+
+/* Micro Text - Refined Fine Print */
+.text-xs {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(0.75rem, 2vw, 0.875rem);
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-rendering: optimizeLegibility;
+}
+
+/* EMPHASIS SYSTEM - Sophisticated Highlighting */
+em, .italic {
+  font-family: 'Source Serif Pro', serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+}
+
+strong, .bold {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+/* BRAND TYPOGRAPHY CLASSES - Premium Branding */
+.text-brand-primary {
+  color: var(--primary);
+  font-weight: 500;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.text-brand-secondary {
+  color: var(--secondary);
+  font-weight: 500;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.text-brand-accent {
+  color: var(--accent);
+  font-weight: 600;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* SECTION NUMBERING - Sophisticated Styling */
+.section-number {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  text-rendering: optimizeLegibility;
+}
+
+/* PREMIUM TYPOGRAPHY UTILITIES */
+.font-display {
+  font-family: 'Playfair Display', serif;
+  font-weight: 200;
+  letter-spacing: -0.03em;
+}
+
+.font-body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+.font-serif {
+  font-family: 'Source Serif Pro', serif;
+  font-weight: 300;
+  letter-spacing: 0.005em;
+}
+
+.safe-y {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
