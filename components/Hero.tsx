@@ -26,11 +26,12 @@ export default function Hero() {
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+              style={{ opacity: 1, transform: 'translateX(0)' }}
             >
               {/* Section Number */}
               <motion.div 
                 className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase"
-                style={{ color: '#5C4F4A' }}
+                style={{ color: '#5C4F4A', opacity: 1, transform: 'translateY(0)' }}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
@@ -43,6 +44,7 @@ export default function Hero() {
               {/* Main Headline - EXACT Typography from Screenshots */}
               <motion.div 
                 className="space-y-2"
+                style={{ opacity: 1, transform: 'translateY(0)' }}
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -74,6 +76,7 @@ export default function Hero() {
               {/* Sophisticated Subtitle */}
               <motion.div 
                 className="mt-12 max-w-2xl"
+                style={{ opacity: 1, transform: 'translateY(0)' }}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.0, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -96,6 +99,7 @@ export default function Hero() {
               {/* Sophisticated CTA Buttons */}
               <motion.div 
                 className="flex flex-col sm:flex-row gap-6 pt-8"
+                style={{ opacity: 1, transform: 'translateY(0)' }}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.0, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
@@ -143,6 +147,7 @@ export default function Hero() {
             {/* Right Column - Portrait Image */}
             <motion.div 
               className="relative"
+              style={{ opacity: 1, transform: 'translateX(0)' }}
               initial={{ opacity: 0, x: 50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -175,6 +180,7 @@ export default function Hero() {
       {/* Scroll Indicator */}
       <motion.div 
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+        style={{ opacity: 1, transform: 'translateX(-50%) translateY(0)' }}
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 1.2 }}
