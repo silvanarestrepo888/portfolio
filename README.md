@@ -55,8 +55,8 @@ A sophisticated, Landor-level portfolio showcasing experience architecture work 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/srestrepo888/experience-architect-portfolio.git
-   cd experience-architect-portfolio
+   git clone https://github.com/srestrepo888/Experience-architect-design.git
+   cd Experience-architect-design
    ```
 
 2. **Install dependencies**
@@ -100,7 +100,7 @@ This portfolio is optimized for Vercel deployment:
 
 - **Email**: silvana@example.com
 - **LinkedIn**: [Silvana Restrepo](https://linkedin.com/in/silvanarestrepo)
-- **Portfolio**: [Live Site](https://experience-architect-portfolio.vercel.app)
+- **Portfolio**: [Live Site](https://experience-architect-design.vercel.app)
 
 ---
 
