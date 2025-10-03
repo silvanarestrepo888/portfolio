@@ -1,7 +1,6 @@
 'use client'
 
 import Image from 'next/image'
-import { motion } from 'framer-motion'
 
 export default function Hero() {
   return (
@@ -21,10 +20,10 @@ export default function Hero() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             
             {/* Left Column - Text Content */}
-            <div className="space-y-12 opacity-100 translate-x-0">
+            <div className="space-y-12">
               {/* Section Number */}
               <div 
-                className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase opacity-100 translate-y-0"
+                className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase"
                 style={{ color: '#5C4F4A' }}
               >
                 <div className="w-8 h-px bg-gradient-to-r from-[#F4A460] to-transparent" />
@@ -33,7 +32,7 @@ export default function Hero() {
               </div>
 
               {/* Main Headline - EXACT Typography from Screenshots */}
-              <div className="space-y-2 opacity-100 translate-y-0">
+              <div className="space-y-2">
                 <h1 
                   className="font-light leading-[0.8] tracking-[-0.02em]"
                   style={{ 
@@ -53,13 +52,13 @@ export default function Hero() {
                     color: '#2C2C2C',
                     textShadow: '0 1px 2px rgba(0,0,0,0.1)'
                   }}
-                  >
-                    ARCHITECT
-                  </h2>
-                </div>
+                >
+                  ARCHITECT
+                </h2>
+              </div>
 
               {/* Sophisticated Subtitle */}
-              <div className="mt-12 max-w-2xl opacity-100 translate-y-0">
+              <div className="mt-12 max-w-2xl">
                 <p 
                   className="text-2xl md:text-3xl font-light leading-[1.6] mb-8"
                   style={{ color: '#5C4F4A' }}
@@ -76,7 +75,7 @@ export default function Hero() {
               </div>
 
               {/* Sophisticated CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-6 pt-8 opacity-100 translate-y-0">
+              <div className="flex flex-col sm:flex-row gap-6 pt-8">
                 <a
                   href="#projects"
                   className="group relative inline-flex items-center justify-center px-12 py-4 text-white font-medium rounded-2xl transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
@@ -108,7 +107,7 @@ export default function Hero() {
             </div>
 
             {/* Right Column - Portrait Image */}
-            <div className="relative opacity-100 translate-x-0">
+            <div className="relative">
               <div className="relative aspect-[4/5] max-w-md mx-auto">
                 {/* Image Container with Sophisticated Styling */}
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl">
@@ -135,7 +134,7 @@ export default function Hero() {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 opacity-100 translate-y-0">
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2">
         <div 
           className="flex flex-col items-center gap-2"
           style={{ color: '#5C4F4A' }}
