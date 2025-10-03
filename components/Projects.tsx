@@ -2,7 +2,6 @@
 
 import Image from 'next/image'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
 import BackgroundSystem from './BackgroundSystem'
 import { DESIGN_SYSTEM } from '../lib/design-system'
 import { FONT_SIZES, FONT_WEIGHTS, LINE_HEIGHTS, LETTER_SPACING, SPACING } from '../lib/design-constants'
@@ -23,57 +22,26 @@ export default function Projects() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         {/* Section Header */}
-        <motion.div 
-          className="text-center mb-16 md:mb-20"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-        >
-          <motion.div 
-            className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-slate-500 mb-8"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
+        <div className="text-center mb-16 md:mb-20">
+          <div className="inline-flex items-center gap-4 text-sm font-medium tracking-[0.2em] uppercase text-slate-500 mb-8">
             <div className="w-8 h-px bg-gradient-to-r from-orange-500 to-transparent" />
             <span>03</span>
             <div className="w-8 h-px bg-gradient-to-l from-orange-500 to-transparent" />
-          </motion.div>
+          </div>
           
-          <motion.h2
-            className="text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-slate-900 mb-6"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-          >
+          <h2 className="text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-slate-900 mb-6">
             Projects
-          </motion.h2>
+          </h2>
           
-          <motion.p 
-            className="text-xl md:text-2xl font-light leading-relaxed text-slate-600 max-w-3xl mx-auto"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-          >
+          <p className="text-xl md:text-2xl font-light leading-relaxed text-slate-600 max-w-3xl mx-auto">
             A selection of strategic consulting projects across various industries.
-          </motion.p>
-        </motion.div>
+          </p>
+        </div>
 
         {/* Sophisticated Projects Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Project 1 - Johnson & Johnson - CHiME Care */}
-          <motion.div
-            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.0, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            whileHover={{ y: -12, scale: 1.02 }}
-          >
+          <div className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50 hover:-translate-y-2 hover:scale-[1.02]">
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
@@ -125,29 +93,20 @@ export default function Projects() {
                 className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
-                <motion.svg 
+                <svg 
                   className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
                   fill="none" 
                   stroke="currentColor" 
                   viewBox="0 0 24 24"
-                  initial={{ x: 0 }}
-                  whileHover={{ x: 4 }}
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </motion.svg>
+                </svg>
               </Link>
             </div>
-          </motion.div>
+          </div>
 
           {/* Project 2 - Nomade Hotels */}
-          <motion.div
-            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.0, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            whileHover={{ y: -12, scale: 1.02 }}
-          >
+          <div className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50 hover:-translate-y-2 hover:scale-[1.02]">
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
@@ -199,29 +158,20 @@ export default function Projects() {
                 className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
-                <motion.svg 
+                <svg 
                   className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
                   fill="none" 
                   stroke="currentColor" 
                   viewBox="0 0 24 24"
-                  initial={{ x: 0 }}
-                  whileHover={{ x: 4 }}
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </motion.svg>
+                </svg>
               </Link>
             </div>
-          </motion.div>
+          </div>
 
           {/* Project 3 - Parques Reunidos */}
-          <motion.div
-            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.0, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            whileHover={{ y: -12, scale: 1.02 }}
-          >
+          <div className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50 hover:-translate-y-2 hover:scale-[1.02]">
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
@@ -273,29 +223,20 @@ export default function Projects() {
                 className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
-                <motion.svg 
+                <svg 
                   className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
                   fill="none" 
                   stroke="currentColor" 
                   viewBox="0 0 24 24"
-                  initial={{ x: 0 }}
-                  whileHover={{ x: 4 }}
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </motion.svg>
+                </svg>
               </Link>
             </div>
-          </motion.div>
+          </div>
 
           {/* Project 4 - Globant */}
-          <motion.div
-            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.0, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            whileHover={{ y: -12, scale: 1.02 }}
-          >
+          <div className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50 hover:-translate-y-2 hover:scale-[1.02]">
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
@@ -347,29 +288,20 @@ export default function Projects() {
                 className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
-                <motion.svg 
+                <svg 
                   className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
                   fill="none" 
                   stroke="currentColor" 
                   viewBox="0 0 24 24"
-                  initial={{ x: 0 }}
-                  whileHover={{ x: 4 }}
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </motion.svg>
+                </svg>
               </Link>
             </div>
-          </motion.div>
+          </div>
 
           {/* Project 5 - Kayanee */}
-          <motion.div
-            className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50"
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.0, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
-            whileHover={{ y: -12, scale: 1.02 }}
-          >
+          <div className="group relative bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-700 overflow-hidden border border-neutral-200/50 hover:-translate-y-2 hover:scale-[1.02]">
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src="/kayanee-hero.png"
@@ -421,19 +353,17 @@ export default function Projects() {
                 className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
-                <motion.svg 
+                <svg 
                   className="w-5 h-5 ml-2 group-hover/link:translate-x-1 transition-transform duration-300" 
                   fill="none" 
                   stroke="currentColor" 
                   viewBox="0 0 24 24"
-                  initial={{ x: 0 }}
-                  whileHover={{ x: 4 }}
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </motion.svg>
+                </svg>
               </Link>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>
