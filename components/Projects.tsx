@@ -53,7 +53,7 @@ export default function Projects() {
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
               
               {/* Project Number Badge */}
-              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-neutral-900 rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 01
               </div>
               
@@ -68,10 +68,10 @@ export default function Projects() {
             
             <div className="p-8">
               <div className="mb-4">
-                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-orange-700 transition-colors duration-300">
                   CHiME Care J&J
                 </h3>
-                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                <p className="text-sm font-medium text-orange-700 uppercase tracking-[0.1em] mb-3">
                   Ophthalmic Practice Innovation
                 </p>
               </div>
@@ -90,7 +90,7 @@ export default function Projects() {
               
               <Link 
                 href="/projects/chime-care"
-                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
+                className="group/link inline-flex items-center text-orange-700 font-semibold hover:text-orange-800 transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
                 <svg 
@@ -118,7 +118,7 @@ export default function Projects() {
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
               
               {/* Project Number Badge */}
-              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-neutral-900 rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 02
               </div>
               
@@ -133,10 +133,10 @@ export default function Projects() {
             
             <div className="p-8">
               <div className="mb-4">
-                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-orange-700 transition-colors duration-300">
                   Nomade Hotels
                 </h3>
-                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                <p className="text-sm font-medium text-orange-700 uppercase tracking-[0.1em] mb-3">
                   Luxury Hospitality Experience Design
                 </p>
               </div>
@@ -155,7 +155,7 @@ export default function Projects() {
               
               <Link 
                 href="/projects/nomade-hotels"
-                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
+                className="group/link inline-flex items-center text-orange-700 font-semibold hover:text-orange-800 transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
                 <svg 
@@ -183,7 +183,7 @@ export default function Projects() {
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
               
               {/* Project Number Badge */}
-              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-neutral-900 rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 03
               </div>
               
@@ -198,10 +198,10 @@ export default function Projects() {
             
             <div className="p-8">
               <div className="mb-4">
-                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-orange-700 transition-colors duration-300">
                   Parques Reunidos
                 </h3>
-                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                <p className="text-sm font-medium text-orange-700 uppercase tracking-[0.1em] mb-3">
                   Entertainment Industry Transformation
                 </p>
               </div>
@@ -220,7 +220,7 @@ export default function Projects() {
               
               <Link 
                 href="/projects/parques-reunidos"
-                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
+                className="group/link inline-flex items-center text-orange-700 font-semibold hover:text-orange-800 transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
                 <svg 
@@ -248,7 +248,7 @@ export default function Projects() {
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
               
               {/* Project Number Badge */}
-              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-neutral-900 rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 04
               </div>
               
@@ -263,10 +263,10 @@ export default function Projects() {
             
             <div className="p-8">
               <div className="mb-4">
-                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-orange-700 transition-colors duration-300">
                   Globant
                 </h3>
-                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                <p className="text-sm font-medium text-orange-700 uppercase tracking-[0.1em] mb-3">
                   AI-Driven Platform Development
                 </p>
               </div>
@@ -285,7 +285,7 @@ export default function Projects() {
               
               <Link 
                 href="/projects/globant"
-                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
+                className="group/link inline-flex items-center text-orange-700 font-semibold hover:text-orange-800 transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
                 <svg 
@@ -313,7 +313,7 @@ export default function Projects() {
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700" />
               
               {/* Project Number Badge */}
-              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-white rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
+              <div className="absolute top-6 right-6 w-12 h-12 bg-primary text-neutral-900 rounded-2xl flex items-center justify-center text-lg font-semibold shadow-lg">
                 05
               </div>
               
@@ -328,10 +328,10 @@ export default function Projects() {
             
             <div className="p-8">
               <div className="mb-4">
-                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                <h3 className="text-2xl font-semibold text-neutral-900 mb-2 group-hover:text-orange-700 transition-colors duration-300">
                   Kayanee
                 </h3>
-                <p className="text-sm font-medium text-primary uppercase tracking-[0.1em] mb-3">
+                <p className="text-sm font-medium text-orange-700 uppercase tracking-[0.1em] mb-3">
                   Wellness Platform for Women in Saudi Arabia
                 </p>
               </div>
@@ -350,7 +350,7 @@ export default function Projects() {
               
               <Link 
                 href="/projects/kayanee"
-                className="group/link inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-all duration-300"
+                className="group/link inline-flex items-center text-orange-700 font-semibold hover:text-orange-800 transition-all duration-300"
               >
                 <span className="group-hover/link:translate-x-1 transition-transform duration-300">View Case Study</span>
                 <svg 
