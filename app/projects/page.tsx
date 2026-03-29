@@ -1,6 +1,16 @@
-"use client"
-
+import type { Metadata } from "next"
 import Link from "next/link"
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description: "A curated selection of strategic consulting and experience design projects — from wellness platforms in Saudi Arabia to global hospitality transformation.",
+  openGraph: {
+    title: "Projects | Silvana Restrepo",
+    description: "A curated selection of strategic consulting and experience design projects.",
+  },
+}
+
+
 import { ArrowRight, Globe, MapPin } from "lucide-react"
 import BackgroundSystem from "../../components/BackgroundSystem"
 import Navigation from "../../components/Navigation"
@@ -142,7 +152,7 @@ export default function ProjectsPage() {
 
                     <div className="flex justify-end">
                       <Link
-                        href={`/project/${project.slug}`}
+                        href={`/projects/${project.slug}`}
                         className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-orange-500 text-white hover:bg-orange-600 transition-all duration-300"
                         aria-label={`View ${project.title} case study`}
                       >

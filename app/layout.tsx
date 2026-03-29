@@ -15,14 +15,32 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Silvana | Experience Architect",
-  description: "Portfolio of Silvana — sophisticated, human-centered strategic design and product leadership.",
-  keywords: ["Experience Architect", "Strategic Design", "Product Leadership", "UX Design", "Business Strategy"],
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL ?? "https://localhost:3000"),
+  title: {
+    default: "Silvana Restrepo | Experience Architect",
+    template: "%s | Silvana Restrepo",
+  },
+  description: "Portfolio of Silvana Restrepo — strategic design and product leadership that transforms business vision into human experiences across global markets.",
+  keywords: ["Experience Architect", "Strategic Design", "Product Leadership", "UX Design", "Business Strategy", "Service Design", "Digital Transformation"],
   authors: [{ name: "Silvana Restrepo" }],
   openGraph: {
-    title: "Silvana | Experience Architect",
-    description: "Portfolio of Silvana — sophisticated, human-centered strategic design and product leadership.",
+    title: "Silvana Restrepo | Experience Architect",
+    description: "Strategic design and product leadership that transforms business vision into human experiences across global markets.",
     type: "website",
+    images: [
+      {
+        url: "/silvana-portrait.png",
+        width: 1200,
+        height: 630,
+        alt: "Silvana Restrepo — Experience Architect",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Silvana Restrepo | Experience Architect",
+    description: "Strategic design and product leadership that transforms business vision into human experiences.",
+    images: ["/silvana-portrait.png"],
   },
 };
 

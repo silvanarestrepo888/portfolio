@@ -1,7 +1,7 @@
+import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
 import BackgroundSystem from '@/components/BackgroundSystem'
 import AnimatedSection from '@/components/animations/AnimatedSection'
 import StaggeredContainer from '@/components/animations/StaggeredContainer'
@@ -156,13 +156,27 @@ const projects: Record<string, ProjectData> = {
 
 
 interface Props {
-  params: {
-    slug: string
+  params: Promise<{ slug: string }>
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params
+  const project = projects[slug]
+  if (!project) return { title: "Project Not Found" }
+  return {
+    title: project.title,
+    description: project.subtitle,
+    openGraph: {
+      title: `${project.title} | Silvana Restrepo`,
+      description: project.subtitle,
+      images: project.images[0] ? [{ url: project.images[0], alt: project.title }] : [],
+    },
   }
 }
 
-export default function ProjectDetail({ params }: Props) {
-  const project = projects[params.slug]
+export default async function ProjectDetail({ params }: Props) {
+  const { slug } = await params
+  const project = projects[slug]
 
   if (!project) {
     return (
@@ -341,8 +355,8 @@ export default function ProjectDetail({ params }: Props) {
               Back to Portfolio
             </Link>
             
-            <Link 
-              href="#footer" 
+            <Link
+              href="/#contact"
               className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary-hover transition-all duration-200"
             >
               Let's Work Together

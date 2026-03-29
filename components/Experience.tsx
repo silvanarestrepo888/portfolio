@@ -51,12 +51,45 @@ export default function Experience() {
     {
       years: "2017—2018",
       role: "Senior Experience Designer",
-      company: "Designit a WIPRO Company", 
+      company: "Designit a WIPRO Company",
       description: "Creating human-centered solutions for complex business challenges.",
       details: {
         scale: "Multi-Client",
         focus: "Human-Centered Design",
         impact: "Solution Innovation"
+      }
+    },
+    {
+      years: "2012—2015",
+      role: "Marketing Director, Real Estate",
+      company: "Grupo Éxito",
+      description: "Leading marketing strategy for one of Latin America's largest retail groups, driving real estate brand positioning and customer experience across Colombia.",
+      details: {
+        scale: "National",
+        focus: "Brand & Marketing",
+        impact: "Real Estate Growth"
+      }
+    },
+    {
+      years: "2008—2012",
+      role: "Business Intelligence Director",
+      company: "Haceb",
+      description: "Directing business intelligence operations and data-driven strategy for Colombia's leading home appliance manufacturer.",
+      details: {
+        scale: "National",
+        focus: "Business Intelligence",
+        impact: "Strategic Analytics"
+      }
+    },
+    {
+      years: "2004—2008",
+      role: "Senior Marketing Leader",
+      company: "UNE-TIGO (EPM)",
+      description: "Shaping brand and marketing strategy for one of Colombia's major telecommunications providers during a pivotal period of industry growth.",
+      details: {
+        scale: "National",
+        focus: "Telecoms Marketing",
+        impact: "Market Leadership"
       }
     }
   ]
