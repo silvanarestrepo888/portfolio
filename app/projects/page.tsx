@@ -99,7 +99,7 @@ export default function ProjectsPage() {
                         {project.services.map((service, idx) => (
                           <span
                             key={idx}
-                            className="inline-block bg-muted px-3 py-1 text-xs text-muted-foreground rounded-full"
+                            className="inline-block bg-white/70 border border-neutral-200 px-3 py-1 text-xs text-neutral-600 rounded-full"
                           >
                             {service}
                           </span>
