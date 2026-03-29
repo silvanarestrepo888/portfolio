@@ -33,6 +33,13 @@ export default function Navigation() {
   }
 
   return (
+    <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-orange-500 focus:text-white focus:rounded-lg focus:font-medium"
+      >
+        Skip to main content
+      </a>
     <nav className={`w-full z-50 transition-all duration-300 fixed top-0 left-0 right-0 ${
       isScrolled 
         ? 'bg-white/80 backdrop-blur-md shadow-lg border-b border-slate-200/50' 
@@ -71,7 +78,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-4">
             <div className="hidden lg:block">
               <button
-                onClick={() => handleNavClick('#footer')}
+                onClick={() => handleNavClick('#contact')}
                 className="bg-orange-500 text-white font-medium px-6 py-2.5 rounded-lg transition-all duration-300 hover:bg-orange-600 hover:shadow-lg hover:-translate-y-0.5"
               >
                 Let's Connect
@@ -79,9 +86,12 @@ export default function Navigation() {
             </div>
             
             {/* Mobile Menu Button */}
-            <button 
+            <button
               className="lg:hidden w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-100 transition-colors duration-300"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-expanded={isMobileMenuOpen}
+              aria-controls="mobile-menu"
+              aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
             >
               <div className="w-5 h-5 flex flex-col justify-center space-y-1">
                 <div className={`w-full h-0.5 bg-slate-700 rounded-full transition-all ${isMobileMenuOpen ? 'rotate-45 translate-y-1.5' : ''}`} />
@@ -95,7 +105,7 @@ export default function Navigation() {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md border-b border-slate-200">
+        <div id="mobile-menu" className="lg:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md border-b border-slate-200">
           <div className="px-6 py-6 space-y-2">
             {navItems.map((item) => (
               <button
@@ -107,7 +117,7 @@ export default function Navigation() {
               </button>
             ))}
             <button
-              onClick={() => handleNavClick('#footer')}
+              onClick={() => handleNavClick('#contact')}
               className="block w-full mt-4 text-white px-4 py-3 rounded-lg transition-all duration-300 bg-orange-500 hover:bg-orange-600 hover:shadow-lg"
             >
               Let's Connect
@@ -116,5 +126,6 @@ export default function Navigation() {
         </div>
       )}
     </nav>
+    </>
   )
 }
