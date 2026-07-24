@@ -63,14 +63,14 @@ export default function Hero() {
                   className="text-2xl md:text-3xl font-light leading-[1.6] mb-8"
                   style={{ color: '#5C4F4A' }}
                 >
-                  Transforming business vision into human experiences—where strategic design meets operational excellence and technological possibility.
+                  Business is my mind. Design is my heart. Technology is my hands.
                 </p>
                 <div className="flex items-center gap-6 text-sm font-medium uppercase tracking-[0.15em]" style={{ color: '#5C4F4A' }}>
-                  <span>Strategic Design</span>
+                  <span>Experience Strategy</span>
                   <div className="w-8 h-px bg-gradient-to-r from-[#F4A460] to-transparent"></div>
-                  <span>Experience Architecture</span>
+                  <span>Business Design</span>
                   <div className="w-8 h-px bg-gradient-to-r from-[#F4A460] to-transparent"></div>
-                  <span>Digital Transformation</span>
+                  <span>Agentic Systems</span>
                 </div>
               </div>
 
